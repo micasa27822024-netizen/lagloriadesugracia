@@ -1,11 +1,11 @@
 {
   "sitio": {
-    "nombre": "Radio Jesús Te Ama",
-    "nombreCorto": "Radio Jesús Te Ama",
-    "eslogan": "Una voz de fe y esperanza",
+    "nombre": "Radio La Gloria de Su Gracia",
+    "nombreCorto": "Radio La Gloria de Su Gracia",
+    "eslogan": "Gracia que transforma, gloria que permanece",
     "descripcion": "Escuchá nuestra radio cristiana en vivo.",
-    "iglesia": "Ministerio Jesús Te Ama",
-    "ciudad": "Gualeguaychú, Entre Ríos",
+    "iglesia": "La Gloria de Su Gracia",
+    "ciudad": "Rosario, Santa Fe",
     "idioma": "es",
     "urlPublica": "",
     "colorBarra": "#22d3ee",
@@ -60,20 +60,6 @@
       "etiqueta": "Radio",
       "icono": "fa-solid fa-radio",
       "titulo": "Programación de la radio"
-    },
-    {
-      "id": "reuniones",
-      "etiqueta": "Reuniones",
-      "icono": "fa-solid fa-church",
-      "color": "#38bdf8",
-      "titulo": "Nuestras reuniones"
-    },
-    {
-      "id": "predicas",
-      "etiqueta": "Prédicas",
-      "icono": "fa-brands fa-youtube",
-      "color": "#ff4d4d",
-      "titulo": "Prédicas y mensajes"
     },
     {
       "id": "estudios",
@@ -290,21 +276,21 @@
         "titulo": "La preparación de la novia",
         "autor": "Mary Bodie",
         "descripcion": "",
-        "url": "https://github.com/micasa27822024-netizen/lagloriadesugracia/blob/main/estudios/LA%20PREPARACI%C3%93N%20DE%20LA%20NOVIA.pdf",
+        "url": "https://micasa27822024-netizen.github.io/lagloriadesugracia/estudios/LA%20PREPARACI%C3%93N%20DE%20LA%20NOVIA.pdf",
         "portada": ""
       },
       {
         "titulo": "Los dos Adanes",
         "autor": "Sidney Copley",
         "descripcion": "",
-        "url": "https://github.com/micasa27822024-netizen/lagloriadesugracia/blob/main/estudios/LOS%20DOS%20ADANES.pdf",
+        "url": "https://micasa27822024-netizen.github.io/lagloriadesugracia/estudios/LOS%20DOS%20ADANES.pdf",
         "portada": ""
       },
       {
         "titulo": "Luz sobre la ley",
         "autor": "Sidney Copley",
         "descripcion": "",
-        "url": "https://github.com/micasa27822024-netizen/lagloriadesugracia/blob/main/estudios/LUZ%20SOBRE%20LA%20LEY.pdf",
+        "url": "https://micasa27822024-netizen.github.io/lagloriadesugracia/estudios/LUZ%20SOBRE%20LA%20LEY.pdf",
         "portada": ""
       }
     ]
