@@ -1,4 +1,4 @@
-/* Editá esta configuración desde editor.html. */
+/* Generado por el editor visual. Volvé a editor.html para modificarlo. */
 window.CONFIG = {
   "sitio": {
     "nombre": "Radio Jesús Te Ama",
@@ -26,12 +26,12 @@ window.CONFIG = {
     "icono": "assets/icono.png"
   },
   "transmision": {
-    "url": "https://stream.zeno.fm/tsp6vhte7ehvv",
+    "url": "https://stream.zeno.fm/u4vn5grfvp8uv",
     "tipo": "audio/mp3",
     "textoEspera": "Sintonizando transmisión en vivo...",
     "metadatos": {
       "proveedor": "zeno",
-      "streamId": "tsp6vhte7ehvv"
+      "streamId": "u4vn5grfvp8uv"
     }
   },
   "modulos": {
@@ -40,10 +40,10 @@ window.CONFIG = {
   },
   "secciones": {
     "programacion": true,
-    "reuniones": true,
-    "predicas": true,
+    "reuniones": false,
+    "predicas": false,
     "estudios": true,
-    "ubicacion": true,
+    "ubicacion": false,
     "chat": true,
     "instalarApp": true,
     "versiculo": true,
@@ -184,12 +184,6 @@ window.CONFIG = {
   },
   "redes": [
     {
-      "tipo": "youtube",
-      "etiqueta": "Youtube",
-      "icono": "fa-brands fa-youtube",
-      "url": "https://www.youtube.com/@MinisterioJesusteama-dv5gd"
-    },
-    {
       "tipo": "chromecast",
       "etiqueta": "Transmitir a Smart TV",
       "icono": "fa-solid fa-tv",
@@ -199,12 +193,6 @@ window.CONFIG = {
       "tipo": "compartir",
       "etiqueta": "Compartir app",
       "url": "https://micasa27822024-netizen.github.io/radiojesusteama/",
-      "icono": "fa-solid fa-share-nodes"
-    },
-    {
-      "tipo": "compartir",
-      "etiqueta": "Devocional Diario",
-      "url": "https://micasa27822024-netizen.github.io/devocionalministeriojesusteama/index.html",
       "icono": "fa-solid fa-share-nodes"
     }
   ],
@@ -278,8 +266,8 @@ window.CONFIG = {
     ]
   },
   "contactos": {
-    "whatsapp": "+5493446660992",
-    "oracion": "+5493446660992",
+    "whatsapp": "+5493412627289",
+    "oracion": "+5493412627289",
     "mensajeWhatsapp": "Hola, quisiera comunicarme con la radio.",
     "mensajeOracion": "Hola, quisiera dejar un pedido de oración:"
   },
@@ -298,6 +286,28 @@ window.CONFIG = {
   "estudios": {
     "titulo": "Estudios Bíblicos",
     "subtitulo": "Libros y materiales para leer",
-    "items": []
+    "items": [
+      {
+        "titulo": "La preparación de la novia",
+        "autor": "Mary Bodie",
+        "descripcion": "",
+        "url": "https://github.com/micasa27822024-netizen/lagloriadesugracia/blob/main/estudios/LA%20PREPARACI%C3%93N%20DE%20LA%20NOVIA.pdf",
+        "portada": ""
+      },
+      {
+        "titulo": "Los dos Adanes",
+        "autor": "Sidney Copley",
+        "descripcion": "",
+        "url": "https://github.com/micasa27822024-netizen/lagloriadesugracia/blob/main/estudios/LOS%20DOS%20ADANES.pdf",
+        "portada": ""
+      },
+      {
+        "titulo": "Luz sobre la ley",
+        "autor": "Sidney Copley",
+        "descripcion": "",
+        "url": "https://github.com/micasa27822024-netizen/lagloriadesugracia/blob/main/estudios/LUZ%20SOBRE%20LA%20LEY.pdf",
+        "portada": ""
+      }
+    ]
   }
 };
