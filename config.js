@@ -10,8 +10,8 @@ window.CONFIG = {
     "idioma": "es",
     "urlPublica": "",
     "colorBarra": "#22d3ee",
-    "mostrarNombre": true,
-    "mostrarLogo": true
+    "mostrarNombre": false,
+    "mostrarLogo": false
   },
   "marca": {
     "primario": "#22d3ee",
